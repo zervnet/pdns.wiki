@@ -4,12 +4,13 @@ A script can be found [here](https://github.com/benj-zen/pdns_docker_dev), which
 
 ### Setup
 ```
+~$ git clone https://github.com/PowerDNS/pdns.git
 ~$ git clone https://github.com/benj-zen/pdns_docker_dev.git
 ~$ cd pdns_docker_dev
 ~/pdns_docker_dev$ ./pdns_dev init
 Please enter the path to your pdns repository: /home/example/pdns_repo_location/
 ```
-*Now the base image will be set up.*
+*After cloning the PowerDNS and pdns_docker_dev repositories the base image will now be set up.*
 
 ### Selecting and configuring a backend
 ```
