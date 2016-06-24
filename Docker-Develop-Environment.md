@@ -31,9 +31,9 @@ Please enter the path to your pdns repository: /home/example/pdns_repo_location/
 *The server will now run. When starting for the first time it can take some time for the backend to initialize.*
 
 ### Testing
+*Repeat the steps above replacing 'server' with 'test' to compile an image capable of running the api-tests.*
 ```
 ~/pdns_docker_dev$ ./pdns_dev configure test
-~/pdns_docker_dev$ ./pdns_dev configure make
-~/pdns_docker_dev$ ./pdns_dev configure run
+~/pdns_docker_dev$ ./pdns_dev make test
+~/pdns_docker_dev$ ./pdns_dev run test
 ```
-*Repeat the steps above replacing 'server' with 'test' to compile an image capable of running the api-tests.*
