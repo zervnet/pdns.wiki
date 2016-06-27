@@ -1,5 +1,9 @@
 A script can be found [here](https://github.com/benj-zen/pdns_docker_dev), which enables you to build and run powerdns with different backend configurations in a docker container managing all dependencies.
 
+## Usecase
+
+The script is designed to provide an easy setup for the powerdns development. You just clone the repository, run the setup and you immediately will be able to compile and run a server. You do not have to install any dependencies (except docker of course).
+
 ## Example workflow
 
 ### Setup
