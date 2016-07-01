@@ -2,10 +2,10 @@ A script can be found [here](https://github.com/benj-zen/pdns_docker_dev), which
 
 ## Usecase & Benefits
 
-The script is designed to provide an easy setup for the powerdns development. You just clone the repository, run the setup and you immediately will be able to compile and run a server or the testcases.  
+The script is designed to provide an easy setup for the powerdns development. You just clone the repository, run the setup and you immediately will be able to compile and run a server or the test cases.  
 The benefits of a docker development enviroment include:
 - You do not have to install any dependencies (except docker of course).
-- It's easy to use pdns with diffrent backends without changing anything on your system
+- It's easy to use pdns with different backends without changing anything on your system
 - It is easy to reproduce problems other developers might face without having to worry that it's a configuration problem of the developers system
 - No need to disable the operating system standard DNS recursor (e.g. Ubuntu)
 
